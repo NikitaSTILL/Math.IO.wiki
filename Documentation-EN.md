@@ -225,3 +225,9 @@ ro = 11350;
 
 Finding the factorial
 > Faktorial (n)
+
+Нахождение суммы векторов в 2D пространстве
+> VectSumm2D (ах, bх, ау, by )
+
+Нахождение суммы векторов в 3D пространстве
+> VectSumm3D (ах, bх, ау, by, az, bz )
