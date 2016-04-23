@@ -226,8 +226,33 @@ ro = 11350;
 Finding the factorial
 > Faktorial (n)
 
+# Vectors
 Finding the sum of vectors in 2D space
-> VectSumm2D (ах, bх, ау, by )
+> VectSumm2D (ax, bx, ay, by)
 
-Finding the sum of vectors in 3D space
-> VectSumm3D (ах, bх, ау, by, az, bz )
+Finding a vector sum 3D space
+> VectSumm3D (ax, bx, ay, by, az, bz)
+
+Finding the difference vectors in 2D space
+> VectDiffer2D (ax, bx, ay, by)
+
+Finding the difference vectors in 3D space
+> VectDiffer3D (ax, bx, ay, by, az, bz)
+
+Multiplication of a vector by a number (scalar) in 2D space
+> VectMultiplScal2D (ax, ay, count)
+
+Multiplication of a vector by a number (scalar) in 2D space
+> VectMultiplScal3D (ax, ay, az, count)
+
+Finding the length of the vector in 2D space
+> VectLength2D (ax, ay, count)
+
+Finding the length of the vector in 2D space
+> VectLength3D (ax, ay, az, count)
+
+The multiplication of vectors in 2D space
+VectMultipl2D (ax, bx, ay, by)
+
+The multiplication of vectors in 3D space
+VectMultipl3D (ax, bx, ay, by, cx, cy)
