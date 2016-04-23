@@ -227,10 +227,33 @@ svin
 Нахождение факториала числа
 > faktorial (n)
 
+# Векторы
 Нахождение суммы векторов в 2D пространстве
 > VectSumm2D (ax, bx, ay, by)
 
 Нахождение суммы векторов в 3D пространстве
 > VectSumm3D (ax, bx, ay, by, az, bz)
 
+Нахождение разности векторов в 2D пространстве
+> VectDiffer2D (ax, bx, ay, by)
 
+Нахождение разности векторов в 3D пространстве
+> VectDiffer3D (ax, bx, ay, by, az, bz)
+
+Умножение вектора на число (скаляр) в 2D пространстве
+> VectMultiplScal2D (ax, ay, count)
+
+Умножение вектора на число (скаляр) в 2D пространстве
+> VectMultiplScal3D (ax, ay, az, count)
+
+Нахождение длинны вектора в 2D пространстве
+> VectLength2D (ax, ay, count)
+
+Нахождение длинны вектора в 2D пространстве
+> VectLength3D (ax, ay, az, count)
+
+Умножение векторов в 2D пространстве
+VectMultipl2D (ax, bx, ay, by)
+
+Умножение векторов в 3D пространстве
+VectMultipl3D (ax, bx, ay, by, cx, cy)
